@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nez Perce County Historical Society and Museum</title>
+    <!-- SEO and favicon -->
+    <meta name="description" content="Explore the history of Nez Perce County at the Historical Society and Museum in Lewiston, Idaho. Discover exhibits, plan your visit, and support local history.">
+    <meta name="keywords" content="Nez Perce County, Lewiston Idaho, historical museum, local history, museum tours, historical society">
+
+    <link rel="icon" type="image/png" href="media/favicon-32x32.png">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Milestone 2 - Google Fonts pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNavigation">
+    <div class="container-fluid">
+        <div class="row min-vh-100">
+            <!-- Milestone 2 - Responsive sidebar and mobile navigation -->
+            <aside class="col-12 col-lg-2 museum-sidebar" role="complementary" aria-label="Museum navigation sidebar">
+                <nav aria-label="Main navigation">
+                    <!-- Navigation heading and mobile menu toggle -->
+                    <div class="d-flex align-items-center justify-content-between px-3">
+                        <h2 class="h5 mb-0">Navigation</h2>
+
+                        <button class="btn museum-menu-toggle d-lg-none" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#mainNavigation" aria-expanded="false" aria-controls="mainNavigation"
+                            aria-label="Toggle navigation">&#9776;
+                        </button>
+                    </div>
+
+                    <!-- Collapsible on mobile, always visible on desktop -->
+                    <div class="collapse d-lg-block mt-3" id="mainNavigation">
+                        <ul class="nav flex-column">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="#museum-title">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#speakers">Speakers Bureau</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#directions">Visit &amp; Tours</a>
+                            </li>
+                            <!-- New Bootstrap Example -->
+                            <!-- Bootstrap Collapse creates an expandable submenu -->
+                            <li class="nav-item">
+                                <button class="nav-link w-100 text-start" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#membershipMenu" aria-expanded="false" aria-controls="membershipMenu">
+                                Memberships &amp; Support
+                                </button>
+
+                                <ul class="collapse list-unstyled" id="membershipMenu">
+                                    <li>
+                                        <a class="nav-link ps-4" href="#membership">Become a Member</a>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link ps-4" href="#membership">Renew Membership</a>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link ps-4" href="#donations">Make a Donation</a>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link ps-4" href="#volunteer">Volunteer Form</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://www.nezpercecountymuseum.com/learn-about-nez-perce-county" target="_blank">Local History</a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </aside>
+
+            <!-- Right Content Area -->
+            <div class="col-12 col-lg-10 museum-page">
+
+                <!-- Museum Header -->
+                <header class="museum-header" role="banner">
+                    <h1 id="museum-title">Nez Perce County Historical Society and Museum</h1>
+                    <p>Tuesday - Saturday | 10am - 4pm</p>
+
+                    <div class="row align-items-center g-3">                    
+                        <div class="col-md-3">
+                            <div class="d-flex align-items-center justify-content-center gap-3">
+                                <img src="media/historical society logo.png" class="museum-logo"
+                                alt="Nez Perce County Historical Society logo">
+                            </div>
+                        </div>
+
+                        <!-- Donation selector (now using Bootstrap 5) -->
+                        <div class="col-md-6">
+                            <div class="museum-donation">
+                                <h2 class="h5 mb-2">Donate to...</h2>
+
+                                <div id="donationCarousel" class="carousel slide">
+                                    <div class="carousel-inner">
+                                        <div class="carousel-item active">
+                                            <a href="https://godonate.akoyago.com/idahocf/fund/nez-perce-hist-soc"
+                                            target="_blank" class="donation-option">Idaho Community Foundation Endowment</a>
+                                        </div>
+
+                                        <div class="carousel-item">
+                                            <a href="https://www.paypal.com/ncp/payment/MS8SN6YS44WRL"
+                                            target="_blank" class="donation-option">Nez Perce County Historical Society Museum</a>
+                                        </div>
+
+                                        <div class="carousel-item">
+                                            <a href="https://www.paypal.com/donate?token=hhoxzbWOLVLsjUk9TbvIOud3dTr_XJKOY7Ngf_PoiyJnIScExXyAKXqStCU0ujtvF4cMZerCpwH_o1O6"
+                                            target="_blank" class="donation-option">Lewiston Chinese Legacy Project</a>
+                                        </div>
+                                    </div>
+
+                                    <!-- Previous donation arrow -->
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#donationCarousel" data-bs-slide="prev">
+                                        <span class="donation-arrow" aria-hidden="true">&#10094;</span>
+                                        <span class="visually-hidden">Previous</span>
+                                    </button>
+                                    
+                                    <!-- Next donation arrow -->
+                                    <button class="carousel-control-next" type="button" data-bs-target="#donationCarousel" data-bs-slide="next">
+                                        <span class="donation-arrow" aria-hidden="true">&#10095;</span>
+                                        <span class="visually-hidden">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Shopping cart -->
+                        <div class="col-md-3">
+                            <a href="https://www.nezpercecountymuseum.com/cart-page?appSectionParams=%7B%22origin%22%3A%22cart-icon%22%7D"
+                            class="btn museum-button" target="_blank">Cart (0)</a>
+                        </div>
+                    </div>
+                </header>
+                <main id="main-content" role="main">
+                    <!-- Announcements -->
+                    <section class="museum-events">
+                        <h2>Upcoming Events &amp; Announcements</h2>
+                        <p class="mb-0">
+                            NPCHS Board Meeting - October 20, 2026<br>
+                            Heritage House @ 4:30 PM
+                        </p>
+                    </section>
+                    <!-- Homepage Content -->
+                    <section class="museum-content">
+                        <h2 class="media-heading">Explore Our Museum</h2>
+
+                        <div class="row g-3 mb-4">
+                            <!-- Museum promotional video -->
+                            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-xxl-4">
+                                <img
+                                    src="media/museum promo video thumbnail.png"
+                                    class="img-fluid museum-thumbnail"
+                                    alt="View of the museum grounds and historic buildings">
+                                <h3 class="media-title">Discover Our Museum</h3>
+                                <p>Explore the museum and discover the rich history of Nez Perce County.</p>
+                            </div>
+
+                            <!-- Museum tours -->
+                            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-xxl-4">
+                                <img
+                                    src="media/museum front thumbnail.jpg"
+                                    class="img-fluid museum-thumbnail"
+                                    alt="Historic museum building advertising daily tours">
+                                <h3 class="media-title">Visit the Museum</h3>
+                                <p>Experience local history through exhibits, artifacts, and museum tours.</p>
+                            </div>
+
+                            <!-- Trailblazers video -->
+                            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-xxl-4">
+                                <img
+                                    src="media/trailblazers video thumbnail.png"
+                                    class="img-fluid museum-thumbnail"
+                                    alt="Historical presenter portraying Governor William Wallace">
+                                <h3 class="media-title">Historical Trailblazers</h3>
+                                <p>Learn about the historical figures who helped shape our region.</p>
+                            </div>
+                        </div>
+
+                        <!-- Quick links -->
+                        <div class="row g-3 text-center">
+                            <div class="col-6 col-md-3">
+                                <a href="https://nezpercecountymuseum.us12.list-manage.com/subscribe?u=9074668aab1259cabe9b9cc14&id=75df1bc32f"
+                                class="btn museum-button w-100" target="_blank">Annual Newsletter</a>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <a href="#membership" class="btn museum-button w-100">Become a Member</a>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <a href="#directions" class="btn museum-button w-100">Directions</a>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <a href="https://www.nezpercecountymuseum.com/shop" class="btn museum-button w-100" target="_blank">Shop</a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Speakers Bureau section -->
+                    <section class="museum-content" id="speakers">
+                        <h2 class="media-heading">Speakers Bureau</h2>
+                        <p>
+                            Explore the history and cultural heritage of our
+                            region through educational presentations offered
+                            by the Speakers Bureau.
+                        </p>
+
+                        <div class="row g-4">
+                            <div class="col-12 col-md-6">
+                                <h3 class="media-title">Speakers &amp; Topics</h3>
+                                <p>
+                                    Discover a variety of presentations covering
+                                    regional history, cultural heritage, and
+                                    historical events.
+                                </p>
+
+                                <a href="https://www.nezpercecountymuseum.com/speakersbureau"
+                                class="btn museum-button" target="_blank">Browse Speakers &amp; Topics</a>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <h3 class="media-title">Request a Speaker</h3>
+                                <p>
+                                    Bring local history to your classroom,
+                                    organization, or community gathering.
+                                    Explore the application process to arrange
+                                    a presentation.
+                                </p>
+
+                                <a href="https://www.nezpercecountymuseum.com/copy-of-speakers-bureau"
+                                class="btn museum-button" target="_blank">Speaker Application</a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Visits & Tours section -->
+                    <section class="museum-content" id="directions">
+                        <h2 class="media-heading">Visit &amp; Tours</h2>
+                        <!-- Museum location and directions -->
+                        <div class="row g-4">
+                            <div class="col-12 col-md-6">
+                                <h3 class="media-title">Museum Location</h3>
+
+                                <!-- This element provides official contact info for browsers, search engines, and screen readers -->
+                                <address>
+                                    Nez Perce County Historical Society &amp; Museum<br>
+                                    45 3rd Street<br>
+                                    Lewiston, ID 83501
+                                </address>
+
+                                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=45+3rd+Street+Lewiston+ID+83501"
+                                class="btn museum-button" target="_blank">Get Directions</a>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <h3 class="media-title">Hours of Operation</h3>
+                                <p>
+                                    Tuesday - Saturday: 10 am - 4 pm<br>
+                                    Sunday - Monday: Closed
+                                </p>
+
+                                <h3 class="media-title">Contact Information</h3>
+                                <p>
+                                    <a href="tel:2087432535">208-743-2535</a><br>
+                                    <a href="mailto:npcmuseum@gmail.com">npcmuseum@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <h3 class="media-title">Schedule a Museum Tour</h3>
+
+                        <p>
+                            Interested in arranging a guided tour or group visit?
+                            Contact the museum for information about tour
+                            availability and scheduling.
+                        </p>
+
+                        <a href="mailto:npcmuseum@gmail.com?subject=Museum%20Tour%20Inquiry"
+                        class="btn museum-button">Request a Tour</a>
+                    </section>
+
+                    <!-- Memberships and Support section -->
+                    <section class="museum-content" id="support">
+                        <h2 class="media-heading">Memberships &amp; Support</h2>
+
+                        <p>
+                            Help preserve the history of Nez Perce County for future generations. Support
+                            the Historical Society and Museum through membership, donations, and volunteer opportunities.
+                        </p>
+
+                        <!-- Boostrap responsive grid -->
+                        <div class="row g-4">
+                            <!-- Membership opportunities -->
+                            <article class="col-12 col-md-4" id="membership">
+                                <h3 class="media-title">Become a Member</h3>
+                                <p>
+                                    Support the preservation of local history
+                                    by becoming a member of the Historical
+                                    Society. Existing members can also contact
+                                    the museum to renew their membership.
+                                </p>
+                                <!-- Adding %20 in the URL as preventative debugging, since URLs can't have spaces. -->
+                                <!-- Referred to as percent encoding. %20 is the character value used for spaces. -->
+                                <a href="mailto:npcmuseum@gmail.com?subject=Membership%20Inquiry"
+                                class="btn museum-button">Membership Inquiry</a>
+                            </article>
+
+                            <!-- Donation opportunities -->
+                            <article class="col-12 col-md-4" id="donations">
+                                <h3 class="media-title">Make a Donation</h3>
+                                <p>
+                                    Contributions help preserve historical
+                                    artifacts, mnaintain exhibits, and support
+                                    the museum's educational efforts.
+                                </p>
+                                <a href="mailto:npcmuseum@gmail.com?subject=Donation%20Inquiry"
+                                class="btn museum-button">Donation Inquiry</a>
+                            </article>
+
+                            <!-- Volunteer opportunities -->
+                            <article class="col-12 col-md-4" id="volunteer">
+                                <h3 class="media-title">Volunteer</h3>
+                                <p>
+                                    Share your time and talents with the museum.
+                                    Help preserve local history and connect
+                                    visitors with the heritage of our community.
+                                </p>
+                                <a href="mailto:npcmuseum@gmail.com?subject=Volunteer%20Inquiry"
+                                class="btn museum-button">Volunteer Inquiry</a>
+                            </article>
+                        </div>
+                    </section>
+                </main>
+                <footer class="museum-footer" role="contentinfo">
+                    <div class="row align-items-center g-3">
+
+                        <div class="col-12 col-md-3 text-center">
+                            <img
+                                src="media/nez perce county logo.png"
+                                class="footer-logo"
+                                alt="Nez Perce County, Idaho seal">
+                        </div>
+                        <div class="col-12 col-md-9">
+                            <p class="mb-1">
+                                <strong>Nez Perce County Museum</strong>
+                            </p>
+                            <p class="mb-1">
+                                45 3rd Street<br>
+                                Lewiston, ID 83501
+                            </p>
+                            <p class="mb-0">
+                                208-743-2535<br>
+                                npcmuseum@gmail.com
+                            </p>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
